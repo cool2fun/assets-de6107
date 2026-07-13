@@ -1,0 +1,60 @@
+{
+  "version": 2,
+  "game": "car-crash",
+  "generatedAt": "2026-07-13T15:34:26.411Z",
+  "chunkSize": 19922944,
+  "assets": {
+    "Build/b816e21d1b6cb97818c02396a02adaf5.data.unityweb": {
+      "kind": "data",
+      "mime": "application/octet-stream",
+      "size": 25485334,
+      "sha256": "7f2334e322563bbc6aaba8138b832e31cd1429f3572ee6b19b1412339f2fe20b",
+      "sourceCompression": "raw",
+      "chunks": [
+        {
+          "path": "_unity_chunks/data-7f2334e322563bbc/part-000.bin",
+          "size": 19922944,
+          "sha256": "3d0d64b822b97a72f7bbe9bbd3d7c5bed2d4e6ed4d8f14f2db682d8172ea5cc9"
+        },
+        {
+          "path": "_unity_chunks/data-7f2334e322563bbc/part-001.bin",
+          "size": 5562390,
+          "sha256": "a064d32f82857d00c28bf71b4f2a71f7f886c49a8f3eab309608f7c7bd08f442"
+        }
+      ]
+    },
+    "Build/d42dacf11eca3c0a28c313cb173bcdc4.wasm.unityweb": {
+      "kind": "wasm",
+      "mime": "application/wasm",
+      "size": 32117966,
+      "sha256": "2b5094deb2ca240f67cb1750b136beeaf75f0ef965d7baff0703f8bf6bc41c97",
+      "sourceCompression": "raw",
+      "chunks": [
+        {
+          "path": "_unity_chunks/wasm-2b5094deb2ca240f/part-000.bin",
+          "size": 19922944,
+          "sha256": "f85c30a1aebd1b405762e2ea9f569888319648fa16789b5eef338ec96eba0f9c"
+        },
+        {
+          "path": "_unity_chunks/wasm-2b5094deb2ca240f/part-001.bin",
+          "size": 12195022,
+          "sha256": "3e99e7404aee41d390c16056b618baf1bee81aa69a3b1c8ee857bea3ef5bff4f"
+        }
+      ]
+    },
+    "Build/d42ac705e1ebe1e0ee02dd20c7d158af.framework.js.unityweb": {
+      "kind": "framework",
+      "mime": "application/javascript; charset=utf-8",
+      "size": 409662,
+      "sha256": "944e074d081df4cadfe6d5d2f517ec79aa08af2ad05a1666ac0a8326d80f0b69",
+      "sourceCompression": "raw",
+      "chunks": [
+        {
+          "path": "_unity_chunks/framework-944e074d081df4ca/part-000.bin",
+          "size": 409662,
+          "sha256": "944e074d081df4cadfe6d5d2f517ec79aa08af2ad05a1666ac0a8326d80f0b69"
+        }
+      ]
+    }
+  }
+}
